@@ -1,0 +1,40 @@
+:root {
+  --ifm-color-primary: #fcee09; 
+  --ifm-color-primary-dark: #d4c900;
+  --ifm-color-primary-darker: #b5ac00;
+  --ifm-color-primary-darkest: #8c8500;
+  --ifm-color-primary-light: #fdf245;
+  --ifm-color-primary-lighter: #fdf463;
+  --ifm-color-primary-lightest: #fefe9a;
+  --ifm-background-color: #0a0a0a;
+  --ifm-font-color-base: #ffffff;
+  --ifm-navbar-background-color: #000000;
+  --ifm-footer-background-color: #000000;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+}
+
+h1, h2, h3, h4 {
+  color: var(--ifm-color-primary);
+  text-transform: uppercase;
+}
+
+code {
+  background: #222;
+  color: #fcee09;
+  border: 1px solid #444;
+}
+
+pre {
+  background: #111 !important;
+  border-left: 5px solid var(--ifm-color-primary);
+}
+
+.pagination-nav__link {
+  border: 1px solid #fcee09 !important;
+  background: #111 !important;
+}
